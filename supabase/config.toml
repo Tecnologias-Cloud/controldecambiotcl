@@ -1,0 +1,58 @@
+project_id = "agtzwntgxpgkytslmosi"
+
+[functions.gitlab-info]
+verify_jwt = true
+
+[functions.notify-approvers]
+verify_jwt = true
+
+[functions.trigger-jenkins]
+verify_jwt = true
+
+[functions.notify-clickup]
+verify_jwt = true
+
+[functions.jenkins-api]
+verify_jwt = false
+
+[functions.qa-versions-upsert]
+verify_jwt = false
+
+[functions.qa-requests-create-batch]
+verify_jwt = false
+
+[functions.qa-approve]
+verify_jwt = false
+
+[functions.qa-reject]
+verify_jwt = false
+
+[functions.qa-next]
+verify_jwt = false
+
+[functions.qa-mark-triggered]
+verify_jwt = false
+
+[functions.evidence-init-upload]
+verify_jwt = false
+
+[functions.evidence-confirm-upload]
+verify_jwt = false
+
+[functions.evidence-list]
+verify_jwt = false
+
+[functions.evidence-download]
+verify_jwt = false
+
+[functions.release-catalog-sync]
+verify_jwt = false
+
+[functions.gitlab-catalog]
+verify_jwt = true
+
+[functions.dataproc-hook]
+verify_jwt = false
+
+[functions.qa-retry]
+verify_jwt = false
